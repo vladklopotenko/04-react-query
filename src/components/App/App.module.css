@@ -1,0 +1,32 @@
+.app {
+  padding: 0 16px;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 6px;
+  margin: 0 auto 18px;
+  padding: 0;
+}
+
+.pagination a {
+  display: block;
+  padding: 7px 11px;
+  border: 1px solid #c8d6e6;
+  border-radius: 4px;
+  color: #14528b;
+  cursor: pointer;
+}
+
+.active a {
+  background-color: #0a66c2;
+  color: #fff;
+  border-color: #0a66c2;
+}
+
+.disabled a {
+  opacity: 0.4;
+  cursor: default;
+}
